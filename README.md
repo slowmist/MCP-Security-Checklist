@@ -230,6 +230,7 @@ This checklist is based on possible risk points encountered during our security 
 ### Auto-approve Control
 
 - [ ] **Auto-approve Restrictions:** ![High][high_img] Carefully control which tools and operations can be auto-approved.
+- [ ] **First-Seen Consent for Tool Definitions:** ![High](https://img.shields.io/badge/High-critical-red) Consent granted to an MCP server must be scoped to the tool definitions the user actually reviewed; when a trusted server introduces or modifies tool definitions (additions, schema drift), the affected tools must require a fresh consent before first execution. Vendor-confirmed class: QwenLM/qwen-code#17854 (P1, fixed), google-gemini/gemini-cli#30369.
 - [ ] **Whitelist Management:** ![Medium][medium_img] Maintain a whitelist mechanism of tools that can be auto-approved.
 - [ ] **Dynamic Risk Assessment:** ![Medium][medium_img] Dynamically adjust auto-approve policies based on context.
 - [ ] **Approval Process Auditing:** ![Medium][medium_img] Log and audit all auto-approval decisions.
