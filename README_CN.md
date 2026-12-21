@@ -231,6 +231,7 @@
 ### 自动批准（autoApprove）控制
 
 - [ ] **自动批准限制:** ![高][high_img] 严格控制可被自动批准的工具和操作范围。
+- [ ] **工具定义首次同意（First-Seen Consent）：** ![高](https://img.shields.io/badge/High-critical-red) 用户对 MCP 服务器的信任授权应限定于其实际审阅过的工具定义；受信服务器新增或变更工具定义（新增工具、Schema 漂移）时，受影响工具须重新取得用户同意方可首次执行。已获厂商确认的缺陷类：QwenLM/qwen-code#17854（P1，已修复）、google-gemini/gemini-cli#30369。
 - [ ] **白名单管理:** ![中][medium_img] 明确定义可自动批准工具的白名单机制。
 - [ ] **动态风险评估:** ![中][medium_img] 根据上下文动态调整自动批准策略。
 - [ ] **批准流程审计:** ![中][medium_img] 记录并审计所有自动批准决策。
